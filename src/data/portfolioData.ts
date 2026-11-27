@@ -289,7 +289,7 @@ export const SOFTWARE_PROJECTS: SoftwareProject[] = [
     category: "FinTech & Risk Intelligence",
     description:
       "Digital asset marketplace and cross-border equity exchange enabling transparent fractional ownership and liquidity.",
-    liveUrl: "https://ubiquitous-funicular-sigma.vercel.app",
+    liveUrl: "https://global-ownership-exchange.vercel.app",
     repoUrl: "https://github.com/bhuvanjakkula/ubiquitous-funicular",
     techStack: ["Equity Exchange", "Fractional Assets", "Global Markets"],
   },
